@@ -1,0 +1,35 @@
+notepad .gitignore
+```
+```
+# Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Android
+android/.gradle/
+android/local.properties
+android/captures/
+android/key.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+
+# Misc
+*.log
+.DS_Store
+
+# Firebase (sensible - ne pas partager)
+firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist

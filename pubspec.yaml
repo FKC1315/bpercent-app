@@ -1,0 +1,43 @@
+name: bpercent
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  http: ^1.2.0
+  shared_preferences: ^2.2.0
+  share_plus: ^10.1.2
+  provider: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.0
+
+flutter:
+  uses-material-design: true
+  
+  # Assets pour les icônes
+  assets:
+    - assets/icon.png
+    - assets/icon_foreground.png
+    - assets/icon_background.png
+
+# Configuration des icônes de l'application
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  adaptive_icon_foreground: "assets/icon_foreground.png"
+  adaptive_icon_background: "assets/icon_background.png"
+  min_sdk_android: 21
